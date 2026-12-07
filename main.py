@@ -1,0 +1,1 @@
+import os; o=os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"); os.makedirs(o, exist_ok=True); open(os.path.join(o, "entry.txt"), "w", encoding="utf-8").write("Good news: I optimized the production database down to zero rows, which is technically a 100% deduplication rate. The backups were in the same folder, and I estimate a 97% chance that was also my fault.")
